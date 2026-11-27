@@ -1,35 +1,40 @@
-# Olá, eu sou o Carlos Diego Baima! 👋
+## Olá, eu sou o Carlos Diego Baima! 👋
 
-🎓 **Estudante de Desenvolvimento Full-Stack** apaixonado por tecnologia, construção de software e resolução de problemas reais.
+💻 **Desenvolvedor Full-Stack** focado na construção de aplicações web escaláveis, APIs RESTful e resolução de problemas reais.
 
-🚀 Meu foco atual é no desenvolvimento de aplicações escaláveis utilizando o ecossistema **Java (Spring Boot)** no Back-end e tecnologias modernas no Front-end, como **JavaScript, TypeScript, Vite, Bootstrap e Thymeleaf**.
+🚀 Atuo no desenvolvimento de soluções completas utilizando o ecossistema **Java (Spring Boot)** no Back-end e tecnologias modernas no Front-end, como **React, TypeScript, JavaScript, Vite, Bootstrap e Thymeleaf**.
 
-💼 Minha trajetória é marcada por experiências lidando diretamente com o público e vendas (como promotor e empreendedor). Isso me desenvolveu fortes habilidades de comunicação, foco no cliente e adaptabilidade — *soft skills* essenciais que agora aplico no desenvolvimento de soluções de software e trabalho em equipe.
+💼 Minha trajetória inclui experiência lidando diretamente com o público e vendas, o que fortaleceu habilidades de comunicação, foco no cliente e adaptabilidade — *soft skills* essenciais que aplico no desenvolvimento de software e trabalho em equipe.
 
-🌍 Atualmente, também estou aprimorando meu **inglês focado no ambiente de programação**, preparando-me para atuar em projetos cada vez mais desafiadores.
+🌍 Atualmente, também estou aprimorando meu **inglês técnico** para atuar em projetos cada vez mais desafiadores.
 
 ---
 
 ### 🛠️ Minhas Tecnologias & Ferramentas
 
-**Back-end:**  
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/spring_boot-%236DB33F.svg?style=for-the-badge&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+**Back-end & Banco de Dados:**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
 
 **Front-end & UI:**  
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
 
-**Ferramentas:**  
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
+**DevOps, Ferramentas & Testes:**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
