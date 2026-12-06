@@ -1,4 +1,4 @@
-## Olá, eu sou o Carlos Diego Baima! 👋
+## Olá, eu sou o Carlos Diego Baima! 
 
 💻 **Desenvolvedor Full-Stack** focado na construção de aplicações web escaláveis, APIs RESTful e resolução de problemas reais.
 
