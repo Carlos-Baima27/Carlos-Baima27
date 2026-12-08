@@ -40,8 +40,6 @@
 
 ### 🏆 Projetos em Destaque
 
-### 🏆 Projetos em Destaque
-
 * 🌦️ **Clima:** Aplicação web de consulta climática em tempo real por cidade, integrando API externa para exibição de temperatura, umidade, vento e precipitação.
 * 📚 **Sistema Acadêmico:** API RESTful robusta para gerenciamento acadêmico, permitindo o cadastro completo (CRUD) de alunos, lançamento de notas e consulta de médias.
 * 💳 **Painel Financeiro (Controle de Despesas):** Painel responsivo para gerenciamento de finanças pessoais, permitindo cadastro de gastos, validação de dados e acompanhamento de totais e despesas recentes.
