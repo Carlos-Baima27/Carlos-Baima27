@@ -4,7 +4,7 @@
 
 🚀 Atuo no desenvolvimento de soluções completas utilizando o ecossistema **Java (Spring Boot)** no Back-end e tecnologias modernas no Front-end, como **React, TypeScript, JavaScript, Vite, Bootstrap e Thymeleaf**.
 
-🎓 Graduando em **Análise e Desenvolvimento de Sistemas (ADS)** e com sólida base prática construída através de formações intensivas (como o programa **Entra21**) e do desenvolvimento de aplicações completas de ponta a ponta. Tenho perfil autodidata, facilidade para aprender em equipe e foco em boas práticas de arquitetura, versionamento e entrega de código limpo.
+🎓 Graduando em **Análise e Desenvolvimento de Sistemas (ADS)** e com sólida base prática construída através de formações intensivas (como o programa **Entra21 da Blusoft**) e do desenvolvimento de aplicações completas de ponta a ponta. Tenho perfil autodidata, facilidade para aprender em equipe e foco em boas práticas de arquitetura, versionamento e entrega de código limpo.
 
 🌍 Atualmente, também estou aprimorando meu **inglês técnico** para atuar em projetos cada vez mais desafiadores.
 
